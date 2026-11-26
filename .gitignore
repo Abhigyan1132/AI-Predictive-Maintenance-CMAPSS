@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+
+# large raw training files (download from Kaggle); the app only needs test_FD001.csv and RUL_FD001.csv
+data/train_*.csv
+data/*_with_clusters.csv
+data/*_EDA.csv
