@@ -1,4 +1,4 @@
-# ✈️ AI Predictive Maintenance System — NASA C-MAPSS Turbofan Engines
+# Intelligent Asset Health Monitoring & Predictive Maintenance using Deep Learning
 
 **Sensor Data → Deep Learning → Remaining Useful Life (RUL) → Maintenance Insights**
 
