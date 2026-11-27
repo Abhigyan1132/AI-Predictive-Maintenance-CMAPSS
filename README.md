@@ -1,4 +1,4 @@
-# ✈️ AI Predictive Maintenance System — NASA C-MAPSS Turbofan Engines
+# Intelligent Asset Health Monitoring & Predictive Maintenance using Deep Learning
 
 **Sensor Data → Deep Learning → Remaining Useful Life (RUL) → Maintenance Insights**
 
@@ -135,7 +135,7 @@ The notebook uses the original training and test datasets for preprocessing and 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/AI-Predictive-Maintenance-CMAPSS.git
+git clone https://github.com/Abhigyan1132/AI-Predictive-Maintenance-CMAPSS.git
 cd PredictiveMaintenance
 ```
 

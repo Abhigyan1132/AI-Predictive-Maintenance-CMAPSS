@@ -186,7 +186,7 @@ def fleet_predictions(fd, name):
 # --------------------------------------------------------------------------- UI
 def main():
     st.set_page_config(page_title="Turbofan Predictive Maintenance", page_icon="✈️", layout="wide")
-    st.title("✈️ AI Predictive Maintenance — Turbofan Engines")
+    st.title("Intelligent Asset Health Monitoring & Predictive Maintenance using Deep Learning")
     st.caption("NASA C-MAPSS · sensor data → model → remaining useful life (RUL) → maintenance risk")
 
     subsets = available_subsets()
